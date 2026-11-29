@@ -1,0 +1,44 @@
+id: oficinarecompensasapp
+name: OficinaRecompensasApp
+version: 1.0.0
+services:
+  auth:
+    enabled: true
+    fabric:
+      enabled: true
+      externalEntraExchange: true
+    password:
+      enabled: false
+    allowedRedirectUris:
+      - http://localhost:5173
+      - http://localhost:5174
+      - http://127.0.0.1:5174
+      - https://valid-hill-10a5c8a058-centralus.webapp.fabricapps.net
+  data:
+    enabled: true
+    path: packages/data
+    buildCommand: npm run build
+    dialect: mssql
+  staticHosting:
+    enabled: true
+    path: packages/frontend
+    folder: dist
+    buildCommand: npm run build:fabric
+    indexDocument: index.html
+    assetAccess: protected
+    embedded:
+      only: false
+  storage:
+    enabled: false
+  functions:
+    enabled: false
+connectors:
+  - name: marinalakehouse
+    type: fabric-sqlanalytics
+    config:
+      workspaceId: 74828bf1-4831-49d0-a1c2-2279901b1fba
+      itemId: 647a7e1f-ced1-43ca-93ec-ada17d71b6c3
+    auth:
+      type: application
+    operations:
+      - name: read
