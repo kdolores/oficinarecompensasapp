@@ -2,7 +2,7 @@
 
 **Una app de Microsoft Fabric construida con prompts, sobre un Lakehouse de solo lectura.**
 
-Demo de la sesión **«Gomu Gomu no Apps: estirando Microsoft Fabric más allá del dashboard»**, de Keyla Dolores y Jorge Muchaypiña, en el evento **Microsoft Fabric's Birthday** (Microsoft Perú, 28 de noviembre de 2026).
+Demo creada por **Keyla Dolores** para la sesión **«Gomu Gomu no Apps: estirando Microsoft Fabric más allá del dashboard»**.
 
 > *Justicia absoluta. Papeleo absoluto.*
 
@@ -98,7 +98,7 @@ El notebook [`data/NB_Marina_Recompensas.ipynb`](data/NB_Marina_Recompensas.ipyn
 
 ## Requisitos
 
-- Un **workspace de Microsoft Fabric con capacidad** (de pago o de prueba), donde puedas crear Lakehouses, notebooks y apps. Si no ves la opción de publicar apps, revisa con el administrador de tu tenant.
+- Un **workspace de Microsoft Fabric con capacidad**, donde puedas crear Lakehouses, notebooks y apps. Para **construir** la app no hace falta capacidad, pero para **publicarla** el workspace debe estar en una capacidad **Fabric (F-SKU)** o **Power BI Premium (P-SKU)**. Si no tienes una, al publicar Fabricator te ofrece iniciar una prueba gratuita o comprar una capacidad. Más detalles en la [guía de publicación de Fabricator](https://spatney.github.io/rayfin-fabricator/docs/ship/deploy).
 - **[Fabricator](https://spatney.github.io/rayfin-fabricator)**, la app de escritorio con la que se construyó.
 - Una **cuenta de GitHub con Copilot**: Fabricator la usa para escribir el código.
 - **Node.js 22.12 o superior, npm y Git.** El asistente de configuración de Fabricator los instala si faltan.
@@ -124,8 +124,8 @@ Si prefieres construirla desde cero, como en la sesión, los prompts que se usar
 
 ## Créditos
 
-- **Keyla Dolores** y **Jorge Muchaypiña**, autores de la sesión y de la demo.
-- Organizadores del evento: Microsoft User Group Perú, BI Expert y Fabric User Group Lima Perú.
+- **Keyla Dolores**: idea, datos, app y demo.
+- **Jorge Muchaypiña**: co-presentador de la sesión «Gomu Gomu no Apps».
 
 ## Aviso
 
