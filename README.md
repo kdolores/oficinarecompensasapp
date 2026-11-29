@@ -127,6 +127,10 @@ Si prefieres construirla desde cero, como en la sesión, los prompts que se usar
 - **Keyla Dolores**: idea, datos, app y demo.
 - **Jorge Muchaypiña**: co-presentador de la sesión «Gomu Gomu no Apps».
 
+## Licencia y uso
+
+Material creado por **[Keyla Dolores](https://www.linkedin.com/in/keyladolores)**: uso libre con fines formativos, citando la fuente.
+
 ## Aviso
 
 Proyecto de comunidad, sin fines de lucro y con fines educativos. *One Piece* y sus personajes son propiedad de Eiichiro Oda, Shueisha y Toei Animation. Este proyecto no está afiliado a ellos ni a Microsoft. Los datos de personajes y las imágenes provienen de APIs hechas por fans, y los avistamientos son ficticios.
